@@ -1,9 +1,9 @@
 {
   "symbol": "ES",
-  "rsi14": 46.88,
+  "rsi14": 48.47,
   "rsi_read": "neutral",
-  "ema8": 7306.08,
-  "ema21": 7399.04,
+  "ema8": 7336.18,
+  "ema21": 7403.42,
   "ema_cross_state": "bearish_bias",
   "last_candle_pattern": null
 }
