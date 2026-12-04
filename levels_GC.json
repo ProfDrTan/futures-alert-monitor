@@ -1,10 +1,10 @@
 {
   "symbol": "GC",
-  "current_price_at_calc": 3788.3,
-  "support": 3886.78,
-  "resistance": 4117.29,
-  "poc": 4168.52,
-  "vah": 4527.09,
-  "val": 3938.01,
+  "current_price_at_calc": 3808.0,
+  "support": 3647.56,
+  "resistance": 4104.14,
+  "poc": 4176.23,
+  "vah": 4392.5,
+  "val": 3815.77,
   "note": "Auto-calculated from 3mo swing points confirmed against volume profile. POC/VAH/VAL from the same volume profile (70% value area around point of control). Edit by hand if needed."
 }
