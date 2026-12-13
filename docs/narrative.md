@@ -7,6 +7,36 @@ alerts: the goal here is a running record of the *reasoning*, so a
 move like the Sept 1-2 NASDAQ swing doesn't happen without a clear
 account of what drove it.
 
+## 2026-12-12 (Saturday) -- ShadowTrader Weekend Edition: "Every Sector Just Broke: Is a Bear ...?"
+
+*Source: Peter Reznicek, ShadowTrader Weekend Edition (YouTube, 12 Dec 2026), from Prof Tan's screenshots.
+A Gemini summary was also shared, but the link only shows when signed in to Gemini, so it is not quoted here.*
+
+**Thursday's breakdown.** All 11 S&P sectors fell 1% or more on Thursday 10 Dec. Peter put this beside an NDR
+study of past "all sectors down 1%+" days. The only legible lines of that study say about a third of the
+signals came during bear markets and that the market tended to trend lower afterwards, on average.
+The rest of it was not readable in the screenshots.
+
+**Friday's partial repair (sector weight | Friday change):** Technology 35.0% | +1.19%, Communications 9.2% | +0.74%,
+Industrials 8.4% | +0.36%, Consumer Discretionary 9.8% | +0.17%, Real Estate 1.9% | +0.11%,
+Financials 12.6% | -0.18%, Healthcare 10.5% | -0.19%, Materials 1.8% | -0.24%, Staples 5.2% | -0.91%,
+Energy 3.6% | -1.36%, Utilities 2.2% | -3.10%. The bounce was narrow: mostly tech and communications,
+while the defensives (utilities, staples) and energy kept falling. His weighted advance/decline chart
+compared Thursday's deep negative reading with Friday's. The axis labels show +45.1 and -308.7.
+
+**NDX daily:** down-trend line from the 31,361.37 high (early October) still caps price. Rising support
+line from the two mid-November lows (about 25,000). Two moving averages overhead at 26,988 (cyan) and
+26,594 (yellow); last 26,312.8. Price is squeezed between the falling trend line and rising support:
+watch for the break either way.
+
+**SPX daily:** high 7,844.52. Moving averages at 7,290.84 (cyan) and 7,194.82 (yellow); last 7,066.17.
+Thursday's drop broke the rising line from the November low. The key horizontal support is
+**6,882.66** (the November low).
+
+**Week ahead (14-18 Dec):** Mon: Oracle earnings. Tue: PPI and core PPI. Wed: retail sales; Lennar
+earnings. Thu: initial and continuing jobless claims; Accenture, Micron and Nike earnings. Oracle and
+Micron are the AI bellwethers that matter most for NQ.
+
 ## 2026-10-16 (Friday) -- Nasdaq -2.1%, worst week since June: AI-debt fear, 9-day chip slide, Brent $110
 
 **Close:** S&P 500 -1.09% to 7,659.44; Nasdaq Composite -2.14% to 26,140.03;
