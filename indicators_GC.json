@@ -1,9 +1,9 @@
 {
   "symbol": "GC",
-  "rsi14": 44.93,
+  "rsi14": 44.49,
   "rsi_read": "neutral",
-  "ema8": 3750.21,
-  "ema21": 3775.08,
+  "ema8": 3734.2,
+  "ema21": 3763.45,
   "ema_cross_state": "bearish_bias",
   "last_candle_pattern": null
 }
