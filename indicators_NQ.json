@@ -1,9 +1,9 @@
 {
   "symbol": "NQ",
-  "rsi14": 46.36,
+  "rsi14": 54.14,
   "rsi_read": "neutral",
-  "ema8": 26372.23,
-  "ema21": 26813.11,
+  "ema8": 26590.11,
+  "ema21": 26859.52,
   "ema_cross_state": "bearish_bias",
   "last_candle_pattern": null
 }
