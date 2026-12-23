@@ -1,10 +1,10 @@
 {
   "symbol": "NQ",
-  "current_price_at_calc": 27788.5,
+  "current_price_at_calc": 28025.25,
   "support": 26318.39,
-  "resistance": 28066.5,
+  "resistance": 28543.25,
   "poc": 27112.98,
-  "vah": 29814.6,
+  "vah": 29655.68,
   "val": 26000.55,
   "note": "Auto-calculated from 3mo swing points confirmed against volume profile. POC/VAH/VAL from the same volume profile (70% value area around point of control). Edit by hand if needed."
 }
