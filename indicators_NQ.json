@@ -1,9 +1,9 @@
 {
   "symbol": "NQ",
-  "rsi14": 58.04,
+  "rsi14": 57.15,
   "rsi_read": "neutral",
-  "ema8": 27613.5,
-  "ema21": 27278.28,
+  "ema8": 27738.22,
+  "ema21": 27359.05,
   "ema_cross_state": "bullish_bias",
   "last_candle_pattern": null
 }
