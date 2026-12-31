@@ -547,5 +547,18 @@
    }
   ],
   "instruments": []
+ },
+ {
+  "week_ending": "2027-01-01",
+  "in_progress": true,
+  "source": "CNBC; IBKR price bars",
+  "ruling_reasons": [
+   {
+    "day": "Wed 30",
+    "text": "Minutes of the 8–9 December Fed meeting (released 03:00 SGT Thursday) leaned hawkish: nearly every official expects more hikes beyond the current 4%–4.25%, and a couple saw a case for a half-point move in December. The Fed's neutral-rate estimate rose to 3.4%. Inflation was blamed on data-centre demand, energy and tariffs. The market barely reacted: the 10-year yield index was 5.06% before the release and 5.06% at its last print, GLD slipped from 322.71 to 322.24, and Nvidia dipped to 135.24 before closing the session at 136.58. Next Fed meeting: 26–27 January, with another quarter-point hike seen as highly likely",
+    "source": "CNBC, 30 Dec 2026; IBKR 30-minute bars (TNX, GLD, NVDA)"
+   }
+  ],
+  "instruments": []
  }
 ]
