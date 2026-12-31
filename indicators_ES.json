@@ -1,9 +1,9 @@
 {
   "symbol": "ES",
-  "rsi14": 52.47,
+  "rsi14": 48.88,
   "rsi_read": "neutral",
-  "ema8": 7380.94,
-  "ema21": 7323.99,
+  "ema8": 7367.12,
+  "ema21": 7323.68,
   "ema_cross_state": "bullish_bias",
   "last_candle_pattern": null
 }
