@@ -1,9 +1,9 @@
 {
   "symbol": "GC",
-  "rsi14": 41.32,
+  "rsi14": 42.09,
   "rsi_read": "neutral",
-  "ema8": 3602.8,
-  "ema21": 3664.21,
+  "ema8": 3604.78,
+  "ema21": 3665.06,
   "ema_cross_state": "bearish_bias",
-  "last_candle_pattern": "bullish_engulfing"
+  "last_candle_pattern": null
 }
